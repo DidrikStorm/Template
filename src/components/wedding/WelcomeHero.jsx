@@ -5,8 +5,8 @@ import coupleImg from "../Untitled.jpg";
 export default function WelcomeHero() {
     return (
         <section id="welcome" className="min-h-screen flex items-center justify-center relative overflow-hidden bg-[var(--color-cream)]">
-            {/* Photo on the right side, behind content */}
-            <div className="absolute inset-y-0 right-0 w-1/2 z-0">
+            {/* Photo on the right side / background */}
+            <div className="absolute inset-0 lg:inset-y-0 lg:right-0 lg:w-1/2 z-0 opacity-25 lg:opacity-100">
                 <img
                     src={coupleImg}
                     alt=""
@@ -14,7 +14,7 @@ export default function WelcomeHero() {
                     style={{ filter: "sepia(22%) saturate(85%) brightness(1.03)" }}
                 />
                 {/* Fade left edge to blend with background */}
-                <div className="absolute inset-0" style={{ background: "linear-gradient(to right, var(--color-cream) 0%, rgba(250,247,242,0.5) 40%, rgba(250,247,242,0.12) 100%)" }} />
+                <div className="absolute inset-0" style={{ background: "linear-gradient(to right, var(--color-cream) 0%, rgba(250,247,242,0.8) 40%, rgba(250,247,242,0.2) 100%)" }} />
             </div>
             {/* Decorative elements */}
             <div className="absolute top-0 left-0 w-full h-full pointer-events-none z-10">

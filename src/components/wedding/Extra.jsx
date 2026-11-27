@@ -46,7 +46,7 @@ export default function Extra() {
                     </motion.div>
 
                     {/* Gift options */}
-                    <div className="grid md:grid-cols-2 gap-6 mb-12">
+                    <div className="grid sm:grid-cols-2 gap-6 mb-12">
                         <motion.div
                             initial={{ opacity: 0, x: -20 }}
                             whileInView={{ opacity: 1, x: 0 }}

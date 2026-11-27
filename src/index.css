@@ -26,9 +26,11 @@
     --radius: 0.75rem;
   }
   .wedding-image {
-    width: 350px;
+    width: 100%;
+    max-width: 350px;
     height: auto;
     border-radius: 20px;
+    margin: 0 auto;
   }
   .location {
     display: flex;
