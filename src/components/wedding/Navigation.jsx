@@ -6,7 +6,7 @@ const navItems = [
     { name: "Välkommen", href: "#welcome" },
     { name: "Schema", href: "#schema" },
     { name: "FAQs", href: "#faqs" },
-    { name: "Resa & Boende", href: "#resa" },
+    { name: "Lokaler", href: "#resa" },
     { name: "Presenter", href: "#presenter" },
     { name: "Extra Information", href: "#extra" },
 ];

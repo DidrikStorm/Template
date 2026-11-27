@@ -15,7 +15,7 @@ export default function TravelAccommodation() {
                     className="text-center mb-16"
                 >
                     <p className="text-[var(--color-terracotta)] tracking-[0.25em] uppercase text-sm mb-4 font-medium">Praktisk information</p>
-                    <h2 className="font-serif text-4xl md:text-5xl text-[var(--color-espresso)] mb-4">Resa & Boende</h2>
+                    <h2 className="font-serif text-4xl md:text-5xl text-[var(--color-espresso)] mb-4">Lokaler</h2>
                     <div className="w-20 h-px bg-[var(--color-champagne)] mx-auto" />
                 </motion.div>
 
@@ -32,7 +32,7 @@ export default function TravelAccommodation() {
                                 <div className="w-12 h-12 rounded-full bg-[var(--color-terracotta)]/10 flex items-center justify-center">
                                     <MapPin className="w-5 h-5 text-[var(--color-terracotta)]" />
                                 </div>
-                                <h3 className="font-serif text-2xl text-[var(--color-espresso)]">Vigsel & Festlokalen</h3>
+                                <h3 className="font-serif text-2xl text-[var(--color-espresso)]">Vigsel</h3>
                             </div>
 
                             <div className="space-y-4 mb-8">
@@ -81,29 +81,63 @@ export default function TravelAccommodation() {
                         </div>
                     </motion.div>
 
-                    {/* Hotels */}
                     <motion.div
-                        initial={{ opacity: 0, x: 30 }}
+                        initial={{ opacity: 0, x: -30 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.8 }}
                     >
-                        <div className="flex items-center gap-3 mb-6">
-                            <div className="w-12 h-12 rounded-full bg-[var(--color-terracotta)]/10 flex items-center justify-center">
-                                <Hotel className="w-5 h-5 text-[var(--color-terracotta)]" />
+                        <div className="bg-[var(--color-rose-tint)] rounded-2xl p-8 md:p-10 h-full border border-[var(--color-border)] shadow-sm">
+                            <div className="flex items-center gap-3 mb-6">
+                                <div className="w-12 h-12 rounded-full bg-[var(--color-terracotta)]/10 flex items-center justify-center">
+                                    <MapPin className="w-5 h-5 text-[var(--color-terracotta)]" />
+                                </div>
+                                <h3 className="font-serif text-2xl text-[var(--color-espresso)]">Middag & Fest</h3>
                             </div>
-                            <h3 className="font-serif text-2xl text-[var(--color-espresso)]">Boende</h3>
-                        </div>
-                        <div className="mt-8 p-6 bg-[var(--color-rose-tint)] border border-[var(--color-border)] rounded-xl">
-                            <p className="text-[var(--color-warm-body)] text-sm flex items-start gap-2">
-                                <Phone className="w-4 h-4 mt-0.5 flex-shrink-0 text-[var(--color-terracotta)]" />
-                                <span>
-                                    Kontakta oss om ni har frågor kring boende på <br />
-                                    <a href="mailto:mail@gmail.com" className="text-[var(--color-terracotta)] hover:underline font-medium">
-                                        mail@gmail.com
-                                    </a>
-                                </span>
-                            </p>
+
+                            <div className="space-y-4 mb-8">
+                                <p className="text-[var(--color-espresso)] font-medium text-lg">Lokal</p>
+                                <p className="text-[var(--color-warm-body)]">
+                                    Adress<br />
+                                    Göteborg
+                                </p>
+                                <p className="text-[var(--color-warm-body)] leading-relaxed">
+                                    Info.
+                                </p>
+                            </div>
+
+                            <div className="space-y-4">
+                                <h4 className="font-medium text-[var(--color-espresso)]">Hur tar man sig dit?</h4>
+                                <div className="space-y-3">
+                                    <div className="flex items-start gap-3">
+                                        <Car className="w-5 h-5 text-[var(--color-terracotta)] mt-0.5" />
+                                        <p className="text-[var(--color-warm-body)] text-sm">
+                                            <span className="font-medium">Med bil:</span> Parkering finns vid lokalen.
+                                        </p>
+                                    </div>
+                                    <div className="mt-8 flex justify-center">
+                                    <Button
+                                        variant="outline"
+                                        className="border-[var(--color-champagne)] text-[var(--color-espresso)] hover:bg-[var(--color-champagne)]/15"
+                                        onClick={() =>{
+                                            window.open("https://www.google.com/maps", "_blank"
+                                            );
+                                        }}
+                                    >
+                                        <ExternalLink></ExternalLink>
+                                        Visa på karta
+
+                                    </Button>
+                                    </div>
+                                    <div className="location">
+                                        <img
+                                            className="wedding-image"
+                                            src="test"
+                                            alt="Bröllops lokal"
+                                        />
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </motion.div>
                 </div>
