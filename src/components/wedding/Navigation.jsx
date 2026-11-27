@@ -73,14 +73,10 @@ export default function Navigation() {
                             onClick={() => scrollToSection("#welcome")}
                             className="flex items-center gap-2 group"
                         >
-                            <Heart className={`w-5 h-5 transition-colors ${
-                                scrolled ? "text-[#c4a67c]" : "text-[#c4a67c]"
-                            } fill-[#c4a67c]/30 group-hover:fill-[#c4a67c]/50`} />
-                            <span className={`font-serif text-lg transition-colors ${
-                                scrolled ? "text-[#4a4038]" : "text-[#4a4038]"
-                            }`}>
-                L & V
-              </span>
+                            <Heart className="w-5 h-5 text-[var(--color-terracotta)] fill-[var(--color-terracotta)]/25 group-hover:fill-[var(--color-terracotta)]/40 transition-colors" />
+                            <span className="font-serif text-lg text-[var(--color-espresso)]">
+                                L & V
+                            </span>
                         </button>
 
                         {/* Desktop Links */}
@@ -89,15 +85,13 @@ export default function Navigation() {
                                 <button
                                     key={item.name}
                                     onClick={() => scrollToSection(item.href)}
-                                    className={`text-sm tracking-wide transition-colors relative ${
-                                        scrolled ? "text-[#6d5f52] hover:text-[#4a4038]" : "text-[#6d5f52] hover:text-[#4a4038]"
-                                    }`}
+                                    className="text-sm tracking-wide text-[var(--color-warm-body)] hover:text-[var(--color-espresso)] transition-colors relative py-1"
                                 >
                                     {item.name}
                                     {activeSection === item.href.substring(1) && (
                                         <motion.div
                                             layoutId="activeNav"
-                                            className="absolute -bottom-1 left-0 right-0 h-px bg-[#c4a67c]"
+                                            className="absolute bottom-0 left-0 right-0 h-px bg-[var(--color-terracotta)]"
                                         />
                                     )}
                                 </button>
@@ -107,9 +101,7 @@ export default function Navigation() {
                         {/* Mobile Menu Button */}
                         <button
                             onClick={() => setIsOpen(!isOpen)}
-                            className={`md:hidden p-2 transition-colors ${
-                                scrolled ? "text-[#4a4038]" : "text-[#4a4038]"
-                            }`}
+                            className="md:hidden p-2 text-[var(--color-espresso)]"
                         >
                             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
                         </button>
@@ -141,7 +133,7 @@ export default function Navigation() {
                             animate={{ x: 0 }}
                             exit={{ x: "100%" }}
                             transition={{ type: "spring", damping: 25, stiffness: 200 }}
-                            className="absolute right-0 top-0 bottom-0 w-72 bg-[#fdfbf7] shadow-xl"
+                            className="absolute right-0 top-0 bottom-0 w-72 bg-[var(--color-cream)] border-l border-[var(--color-border)] shadow-xl"
                         >
                             <div className="pt-24 px-8">
                                 {navItems.map((item, index) => (
@@ -151,10 +143,10 @@ export default function Navigation() {
                                         animate={{ opacity: 1, x: 0 }}
                                         transition={{ delay: index * 0.05 }}
                                         onClick={() => scrollToSection(item.href)}
-                                        className={`block w-full text-left py-4 border-b border-[#e8ddd0] text-lg transition-colors ${
+                                        className={`block w-full text-left py-4 border-b border-[var(--color-border)] text-lg transition-colors ${
                                             activeSection === item.href.substring(1)
-                                                ? "text-[#c4a67c] font-medium"
-                                                : "text-[#6d5f52]"
+                                                ? "text-[var(--color-terracotta)] font-medium"
+                                                : "text-[var(--color-warm-body)] hover:text-[var(--color-espresso)]"
                                         }`}
                                     >
                                         {item.name}

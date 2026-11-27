@@ -4,23 +4,23 @@ import coupleImg from "../Untitled.jpg";
 
 export default function WelcomeHero() {
     return (
-        <section id="welcome" className="min-h-screen flex items-center justify-center relative overflow-hidden bg-[#fdfbf7]">
+        <section id="welcome" className="min-h-screen flex items-center justify-center relative overflow-hidden bg-[var(--color-cream)]">
             {/* Photo on the right side, behind content */}
             <div className="absolute inset-y-0 right-0 w-1/2 z-0">
                 <img
                     src={coupleImg}
                     alt=""
                     className="w-full h-full object-cover"
-                    style={{ filter: "sepia(40%) saturate(60%) brightness(1.05) hue-rotate(10deg)" }}
+                    style={{ filter: "sepia(22%) saturate(85%) brightness(1.03)" }}
                 />
                 {/* Fade left edge to blend with background */}
-                <div className="absolute inset-0" style={{ background: "linear-gradient(to right, #fdfbf7 0%, rgba(253,251,247,0.4) 40%, rgba(253,251,247,0.1) 100%)" }} />
+                <div className="absolute inset-0" style={{ background: "linear-gradient(to right, var(--color-cream) 0%, rgba(250,247,242,0.5) 40%, rgba(250,247,242,0.12) 100%)" }} />
             </div>
             {/* Decorative elements */}
             <div className="absolute top-0 left-0 w-full h-full pointer-events-none z-10">
-                <div className="absolute top-20 left-10 w-32 h-32 bg-[#d4c4b0]/20 rounded-full blur-3xl" />
-                <div className="absolute bottom-32 right-20 w-48 h-48 bg-[#c9b8a8]/20 rounded-full blur-3xl" />
-                <div className="absolute top-1/3 right-10 w-24 h-24 bg-[#e8ddd0]/30 rounded-full blur-2xl" />
+                <div className="absolute top-20 left-10 w-40 h-40 bg-[#E8C5B8]/30 rounded-full blur-3xl" />
+                <div className="absolute bottom-32 right-20 w-56 h-56 bg-[#D6A87C]/20 rounded-full blur-3xl" />
+                <div className="absolute top-1/3 right-10 w-32 h-32 bg-[#8A9A86]/20 rounded-full blur-2xl" />
             </div>
 
             <div className="container mx-auto px-6 py-20 relative z-20">
@@ -35,7 +35,7 @@ export default function WelcomeHero() {
                         initial={{ scaleX: 0 }}
                         animate={{ scaleX: 1 }}
                         transition={{ duration: 1.2, delay: 0.3 }}
-                        className="w-24 h-px bg-gradient-to-r from-transparent via-[#b8a89a] to-transparent mx-auto mb-8"
+                        className="w-24 h-px bg-gradient-to-r from-transparent via-[var(--color-champagne)] to-transparent mx-auto mb-8"
                     />
 
                     {/* Pre-heading */}
@@ -43,7 +43,7 @@ export default function WelcomeHero() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.5 }}
-                        className="text-[#8a7968] tracking-[0.3em] uppercase text-sm mb-6 font-light"
+                        className="text-[var(--color-terracotta)] tracking-[0.25em] uppercase text-sm mb-6 font-medium"
                     >
                         Vi ska gifta oss
                     </motion.p>
@@ -53,7 +53,7 @@ export default function WelcomeHero() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.7, duration: 0.8 }}
-                        className="font-serif text-5xl md:text-7xl lg:text-8xl text-[#4a4038] mb-4 leading-tight"
+                        className="font-serif text-5xl md:text-7xl lg:text-8xl text-[var(--color-espresso)] mb-4 leading-tight"
                     >
                         Lydia
                     </motion.h1>
@@ -64,16 +64,16 @@ export default function WelcomeHero() {
                         transition={{ delay: 1, duration: 0.5 }}
                         className="flex items-center justify-center gap-4 my-4"
                     >
-                        <div className="w-16 h-px bg-[#c9b8a8]" />
-                        <Heart className="w-5 h-5 text-[#c4a67c] fill-[#c4a67c]/30" />
-                        <div className="w-16 h-px bg-[#c9b8a8]" />
+                        <div className="w-16 h-px bg-[var(--color-champagne-light)]" />
+                        <Heart className="w-5 h-5 text-[var(--color-terracotta)] fill-[var(--color-terracotta)]/25" />
+                        <div className="w-16 h-px bg-[var(--color-champagne-light)]" />
                     </motion.div>
 
                     <motion.h1
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.9, duration: 0.8 }}
-                        className="font-serif text-5xl md:text-7xl lg:text-8xl text-[#4a4038] mb-12"
+                        className="font-serif text-5xl md:text-7xl lg:text-8xl text-[var(--color-espresso)] mb-12"
                     >
                         Vincent
                     </motion.h1>
@@ -85,10 +85,10 @@ export default function WelcomeHero() {
                         transition={{ delay: 1.2 }}
                         className="space-y-2"
                     >
-                        <p className="text-[#6d5f52] tracking-[0.2em] uppercase text-lg font-light">
+                        <p className="text-[var(--color-terracotta)] tracking-[0.2em] uppercase text-lg font-medium">
                             24 April 2027
                         </p>
-                        <p className="text-[#8a7968] tracking-wide">
+                        <p className="text-[var(--color-warm-body)] tracking-wide">
                             Lokal<br />
                             Gata <br/>
                             Göteborg, Sverige <br/>
@@ -107,7 +107,7 @@ export default function WelcomeHero() {
                         <motion.div
                             animate={{ y: [0, 8, 0] }}
                             transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-                            className="w-px h-12 bg-gradient-to-b from-[#c9b8a8] to-transparent mx-auto"
+                            className="w-px h-12 bg-gradient-to-b from-[var(--color-champagne)] to-transparent mx-auto"
                         />
                     </motion.div>
                 </motion.div>

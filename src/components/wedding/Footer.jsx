@@ -3,7 +3,7 @@ import { Heart, Mail, Instagram } from "lucide-react";
 
 export default function Footer() {
     return (
-        <footer className="py-16 bg-[#4a4038] text-white/80">
+        <footer className="py-16 bg-[var(--color-espresso)] text-white/80">
             <div className="container mx-auto px-6">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
@@ -13,15 +13,15 @@ export default function Footer() {
                     className="text-center"
                 >
                     {/* Names */}
-                    <h3 className="font-serif text-3xl md:text-4xl text-white mb-2">
+                    <h3 className="font-serif text-3xl md:text-4xl text-[var(--color-cream)] mb-2">
                         Lydia & Vincent
                     </h3>
-                    <p className="text-white/60 mb-8">24 April 2027</p>
+                    <p className="text-[var(--color-champagne-light)]/80 mb-8">24 April 2027</p>
 
                     {/* Divider */}
                     <div className="flex items-center justify-center gap-4 mb-8">
                         <div className="w-16 h-px bg-white/20" />
-                        <Heart className="w-4 h-4 text-[#c4a67c] fill-[#c4a67c]/50" />
+                        <Heart className="w-4 h-4 text-[var(--color-champagne)] fill-[var(--color-champagne)]/40" />
                         <div className="w-16 h-px bg-white/20" />
                     </div>
 
@@ -29,27 +29,20 @@ export default function Footer() {
                     <div className="flex flex-col md:flex-row items-center justify-center gap-6 mb-8">
                         <a
                             href="mailto:Mail@gmail.com"
-                            className="flex items-center gap-2 text-white/70 hover:text-white transition-colors"
+                            className="flex items-center gap-2 text-[var(--color-cream)]/80 hover:text-white transition-colors"
                         >
-                            <Mail className="w-4 h-4" />
+                            <Mail className="w-4 h-4 text-[var(--color-champagne)]" />
                             Mail@gmail.com
                         </a>
-                        {/* <a
-                            href="https://www.instagram.com/"
-                            className="flex items-center gap-2 text-white/70 hover:text-white transition-colors"
-                        >
-                            <Instagram className="w-4 h-4" />
-                            @
-                        </a>*/}
                     </div>
 
                     {/* Hashtag */}
-                    <p className="text-[#c4a67c] font-medium tracking-wide mb-8">
+                    <p className="text-[var(--color-champagne)] font-medium tracking-wide mb-8">
                         #LydiaOchVincent2027
                     </p>
 
                     {/* Copyright */}
-                    <p className="text-white/40 text-sm">
+                    <p className="text-[var(--color-cream)]/40 text-sm">
                         Med kärlek skapat för vår stora dag
                     </p>
                 </motion.div>

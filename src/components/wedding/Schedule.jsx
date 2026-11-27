@@ -4,7 +4,7 @@ import { Icon } from '@iconify/react';
 
 const scheduleItems = [
     {
-        time: "15:30",
+        time: "14:00",
         title: "Vigsel",
         description: "Ceremonin äger rum i den trevliga trädgården.",
         icon: Church,
@@ -54,7 +54,7 @@ const scheduleItems = [
 
 export default function Schedule() {
     return (
-        <section id="schema" className="py-24 md:py-32 bg-gradient-to-b from-[#fdfbf7] to-[#f7f3ed]">
+        <section id="schema" className="py-24 md:py-32 bg-gradient-to-b from-[var(--color-cream)] to-[var(--color-cream-soft)]">
             <div className="container mx-auto px-6">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
@@ -63,9 +63,9 @@ export default function Schedule() {
                     transition={{ duration: 0.8 }}
                     className="text-center mb-16"
                 >
-                    <p className="text-[#b8a89a] tracking-[0.3em] uppercase text-sm mb-4">Programmet</p>
-                    <h2 className="font-serif text-4xl md:text-5xl text-[#4a4038] mb-4">Schema</h2>
-                    <div className="w-20 h-px bg-[#c9b8a8] mx-auto" />
+                    <p className="text-[var(--color-terracotta)] tracking-[0.25em] uppercase text-sm mb-4 font-medium">Programmet</p>
+                    <h2 className="font-serif text-4xl md:text-5xl text-[var(--color-espresso)] mb-4">Schema</h2>
+                    <div className="w-20 h-px bg-[var(--color-champagne)] mx-auto" />
                 </motion.div>
 
                 <div className="max-w-3xl mx-auto">
@@ -80,23 +80,23 @@ export default function Schedule() {
                         >
                             {/* Time */}
                             <div className="w-20 md:w-24 flex-shrink-0 text-right">
-                                <span className="font-serif text-2xl md:text-3xl text-[#c4a67c]">{item.time}</span>
+                                <span className="font-serif text-2xl md:text-3xl text-[var(--color-terracotta)]">{item.time}</span>
                             </div>
 
                             {/* Line and dot */}
                             <div className="flex flex-col items-center">
-                                <div className="w-12 h-12 rounded-full bg-[#f7f3ed] border-2 border-[#c9b8a8] flex items-center justify-center">
-                                    <item.icon className="w-5 h-5 text-[#8a7968]" />
+                                <div className="w-12 h-12 rounded-full bg-white border-2 border-[var(--color-champagne-light)] shadow-sm flex items-center justify-center">
+                                    <item.icon className="w-5 h-5 text-[var(--color-terracotta)]" />
                                 </div>
                                 {index < scheduleItems.length - 1 && (
-                                    <div className="w-px h-full min-h-[60px] bg-gradient-to-b from-[#c9b8a8] to-[#e8ddd0]" />
+                                    <div className="w-px h-full min-h-[60px] bg-gradient-to-b from-[var(--color-champagne)] to-[var(--color-border)]" />
                                 )}
                             </div>
 
                             {/* Content */}
                             <div className="flex-1 pb-8">
-                                <h3 className="font-serif text-xl md:text-2xl text-[#4a4038] mb-2">{item.title}</h3>
-                                <p className="text-[#6d5f52] leading-relaxed">{item.description}</p>
+                                <h3 className="font-serif text-xl md:text-2xl text-[var(--color-espresso)] mb-2">{item.title}</h3>
+                                <p className="text-[var(--color-warm-body)] leading-relaxed">{item.description}</p>
                             </div>
                         </motion.div>
                     ))}

@@ -34,21 +34,21 @@ function FAQItem({ faq, isOpen, onClick }) {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="border-b border-[#e8ddd0] last:border-b-0"
+            className="border-b border-[var(--color-border)] last:border-b-0"
         >
             <button
                 onClick={onClick}
                 className="w-full py-6 flex items-center justify-between text-left group"
             >
-        <span className="font-serif text-lg md:text-xl text-[#4a4038] group-hover:text-[#6d5f52] transition-colors pr-4">
-          {faq.question}
-        </span>
+                <span className="font-serif text-lg md:text-xl text-[var(--color-espresso)] group-hover:text-[var(--color-terracotta)] transition-colors pr-4">
+                    {faq.question}
+                </span>
                 <motion.div
                     animate={{ rotate: isOpen ? 180 : 0 }}
                     transition={{ duration: 0.3 }}
                     className="flex-shrink-0"
                 >
-                    <ChevronDown className="w-5 h-5 text-[#b8a89a]" />
+                    <ChevronDown className="w-5 h-5 text-[var(--color-terracotta)]" />
                 </motion.div>
             </button>
             <AnimatePresence>
@@ -60,13 +60,13 @@ function FAQItem({ faq, isOpen, onClick }) {
                         transition={{ duration: 0.3, ease: "easeInOut" }}
                         className="overflow-hidden"
                     >
-                        <p className="pb-6 text-[#6d5f52] leading-relaxed whitespace-pre-line">
+                        <p className="pb-6 text-[var(--color-warm-body)] leading-relaxed whitespace-pre-line">
                             {faq.answer}
                         </p>
                         {faq.link && (
                             <a
                                 href={faq.link.href}
-                                className="inline-block pb-6 text-[#c4a67c] hover:text-[#a88a5c] underline underline-offset-2 transition-colors"
+                                className="inline-block pb-6 text-[var(--color-terracotta)] hover:underline underline-offset-2 transition-colors"
                             >
                                 {faq.link.text} →
                             </a>
@@ -82,7 +82,7 @@ export default function FAQs() {
     const [openIndex, setOpenIndex] = useState(null);
 
     return (
-        <section id="faqs" className="py-24 md:py-32 bg-[#f7f3ed]">
+        <section id="faqs" className="py-24 md:py-32 bg-[var(--color-cream-soft)]">
             <div className="container mx-auto px-6">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
@@ -91,12 +91,12 @@ export default function FAQs() {
                     transition={{ duration: 0.8 }}
                     className="text-center mb-16"
                 >
-                    <p className="text-[#b8a89a] tracking-[0.3em] uppercase text-sm mb-4">Frågor & Svar</p>
-                    <h2 className="font-serif text-4xl md:text-5xl text-[#4a4038] mb-4">FAQs</h2>
-                    <div className="w-20 h-px bg-[#c9b8a8] mx-auto" />
+                    <p className="text-[var(--color-terracotta)] tracking-[0.25em] uppercase text-sm mb-4 font-medium">Frågor & Svar</p>
+                    <h2 className="font-serif text-4xl md:text-5xl text-[var(--color-espresso)] mb-4">FAQs</h2>
+                    <div className="w-20 h-px bg-[var(--color-champagne)] mx-auto" />
                 </motion.div>
 
-                <div className="max-w-3xl mx-auto bg-white/60 backdrop-blur-sm rounded-2xl p-6 md:p-10 shadow-sm">
+                <div className="max-w-3xl mx-auto bg-white/80 backdrop-blur-sm rounded-2xl p-6 md:p-10 shadow-sm border border-[var(--color-border)]">
                     {faqs.map((faq, index) => (
                         <FAQItem
                             key={index}

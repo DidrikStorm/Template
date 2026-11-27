@@ -81,10 +81,10 @@ export default function EnvelopeIntro({ onOpen }) {
                         transition={{ duration: 1, delay: 0.3 }}
                         className="text-center mb-8 md:mb-12"
                     >
-                        <p className="text-[#8a7a6d] tracking-[0.3em] uppercase text-xs md:text-sm mb-4">
+                        <p className="text-[var(--color-terracotta)] tracking-[0.25em] uppercase text-xs md:text-sm mb-4 font-medium">
                             Varmt Välkomna till
                         </p>
-                        <h1 className="font-serif text-4xl md:text-6xl text-[#5a4a3d] italic">
+                        <h1 className="font-serif text-4xl md:text-6xl text-[var(--color-espresso)] italic">
                             Lydia och Vincents bröllop
                         </h1>
                     </motion.div>
@@ -156,7 +156,7 @@ export default function EnvelopeIntro({ onOpen }) {
                             initial={{ opacity: 0 }}
                             animate={{ opacity: 1 }}
                             transition={{ delay: 1.5, duration: 0.5 }}
-                            className="mt-10 md:mt-14 text-[#8a7a6d] tracking-[0.3em] uppercase text-xs"
+                            className="mt-10 md:mt-14 text-[var(--color-terracotta)] tracking-[0.25em] uppercase text-xs font-medium"
                         >
                             Tryck för att öppna
                         </motion.p>
