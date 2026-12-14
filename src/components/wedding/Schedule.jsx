@@ -5,8 +5,8 @@ import { Icon } from '@iconify/react';
 const scheduleItems = [
     {
         time: "14:00",
-        title: "Vigsel",
-        description: "Ceremonin äger rum i den trevliga trädgården.",
+        title: "Vigsel Askims kyrka",
+        description: "text.",
         icon: Church,
     },
     {
@@ -17,8 +17,8 @@ const scheduleItems = [
     },
     {
         time: "16:15",
-        title: "Mingel & Fördrink",
-        description: "Välkomstdrink och mingel i trädgården.",
+        title: "Reveljen",
+        description: "Välkomstdrink och mingel i middag och festlokalen.",
         icon: GlassWater,
     },
     {

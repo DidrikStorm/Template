@@ -36,9 +36,10 @@ export default function TravelAccommodation() {
                             </div>
 
                             <div className="space-y-4 mb-8">
-                                <p className="text-[var(--color-espresso)] font-medium text-lg">Lokal</p>
+                                <p className="text-[var(--color-espresso)] font-medium text-lg">Askims kyrka</p>
                                 <p className="text-[var(--color-warm-body)]">
-                                    Adress<br />
+                                    Skalldalsvägen 1 <br />
+                                    436 52 Hovås<br />
                                     Göteborg
                                 </p>
                                 <p className="text-[var(--color-warm-body)] leading-relaxed">
@@ -60,8 +61,11 @@ export default function TravelAccommodation() {
                                         variant="outline"
                                         className="border-[var(--color-champagne)] text-[var(--color-espresso)] hover:bg-[var(--color-champagne)]/15"
                                         onClick={() =>{
-                                            window.open("https://www.google.com/maps", "_blank"
-                                            );
+                                            window.open(
+  "https://www.google.com/maps/place/Askims+kyrka/@57.6162704,11.9386906,17z/data=!3m1!4b1!4m6!3m5!1s0x464fed7a48bb7e33:0x54222b06c9885c8b!8m2!3d57.6162704!4d11.9412655!16s%2Fg%2F122nc772?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+  "_blank"
+);
+
                                         }}
                                     >
                                         <ExternalLink></ExternalLink>
@@ -96,9 +100,10 @@ export default function TravelAccommodation() {
                             </div>
 
                             <div className="space-y-4 mb-8">
-                                <p className="text-[var(--color-espresso)] font-medium text-lg">Lokal</p>
+                                <p className="text-[var(--color-espresso)] font-medium text-lg">Reveljen</p>
                                 <p className="text-[var(--color-warm-body)]">
-                                    Adress<br />
+                                    Skeppet Ärans Väg 11 <br />
+                                     426 71 Västra Frölunda<br />
                                     Göteborg
                                 </p>
                                 <p className="text-[var(--color-warm-body)] leading-relaxed">
@@ -120,8 +125,10 @@ export default function TravelAccommodation() {
                                         variant="outline"
                                         className="border-[var(--color-champagne)] text-[var(--color-espresso)] hover:bg-[var(--color-champagne)]/15"
                                         onClick={() =>{
-                                            window.open("https://www.google.com/maps", "_blank"
-                                            );
+                                            window.open(
+  "https://www.google.com/maps/place/Reveljen/@57.6852139,11.8899132,17z/data=!3m1!4b1!4m6!3m5!1s0x464f8cda91fcf3cd:0x367c141478adb792!8m2!3d57.6852139!4d11.8924881!16s%2Fg%2F1hcb0grwk?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+  "_blank"
+);
                                         }}
                                     >
                                         <ExternalLink></ExternalLink>

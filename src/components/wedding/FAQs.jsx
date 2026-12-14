@@ -6,7 +6,7 @@ import { ChevronDown } from "lucide-react";
 const faqs = [
     {
         question: "Vad är klädkoden?",
-        answer: `Klädkod: Text här`
+        answer: `Klädkod:  Något du känner dig bekväm i, men gärna lite uppklätt. Vi vill att ni ska känna er fina och festliga!`,
     },
     {
         question: "Får man hålla tal?",
