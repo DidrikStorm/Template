@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
-import { Heart } from "lucide-react";
+import { Heart, Calendar, Utensils, Church } from "lucide-react";
 import coupleImg from "../Untitled.jpg";
 
 export default function WelcomeHero() {
     return (
-        <section id="welcome" className="min-h-screen flex items-center justify-center relative overflow-hidden bg-[var(--color-cream)]">
+        <section id="welcome" className="min-h-dvh flex items-center justify-center relative overflow-hidden bg-[var(--color-cream)]">
             {/* Photo on the right side / background */}
             <div className="absolute inset-0 lg:inset-y-0 lg:right-0 lg:w-1/2 z-0 opacity-25 lg:opacity-100">
                 <img
@@ -18,9 +18,9 @@ export default function WelcomeHero() {
             </div>
             {/* Decorative elements */}
             <div className="absolute top-0 left-0 w-full h-full pointer-events-none z-10">
-                <div className="absolute top-20 left-10 w-40 h-40 bg-[#E8C5B8]/30 rounded-full blur-3xl" />
-                <div className="absolute bottom-32 right-20 w-56 h-56 bg-[#D6A87C]/20 rounded-full blur-3xl" />
-                <div className="absolute top-1/3 right-10 w-32 h-32 bg-[#8A9A86]/20 rounded-full blur-2xl" />
+                <div className="absolute top-20 left-10 w-40 h-40 bg-[var(--color-primary)]/10 rounded-full blur-2xl" />
+                <div className="absolute bottom-32 right-20 w-56 h-56 bg-[var(--color-secondary)]/20 rounded-full blur-2xl" />
+                <div className="absolute top-1/3 right-10 w-32 h-32 bg-[var(--color-accent)]/15 rounded-full blur-xl" />
             </div>
 
             <div className="container mx-auto px-6 py-20 relative z-20">
@@ -43,7 +43,7 @@ export default function WelcomeHero() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.5 }}
-                        className="text-[var(--color-terracotta)] tracking-[0.25em] uppercase text-sm mb-6 font-medium"
+                        className="text-[var(--color-warm-muted)] text-sm mb-6 font-medium"
                     >
                         Vi ska gifta oss
                     </motion.p>
@@ -78,23 +78,28 @@ export default function WelcomeHero() {
                         Vincent
                     </motion.h1>
 
-                    {/* Date */}
+                    {/* Date & Locations with icons */}
                     <motion.div
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 1.2 }}
-                        className="space-y-2"
+                        className="space-y-4 max-w-sm mx-auto"
                     >
-                        <p className="text-[var(--color-terracotta)] tracking-[0.2em] uppercase text-lg font-medium">
-                            24 April 2027
-                        </p>
-                        <p className="text-[var(--color-warm-body)] tracking-wide">
-                            Lokal<br />
-                            Gata <br/>
-                            Göteborg, Sverige <br/>
-                            Vart Sverige
-                        </p>
-
+                        <div className="flex items-center justify-center gap-2 text-[var(--color-warm-muted)] font-medium text-lg">
+                            <Calendar className="w-5 h-5 text-[var(--color-terracotta)]" />
+                            <span className="tracking-[0.25em]">24 April 2027</span>
+                        </div>
+                        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 text-sm text-[var(--color-warm-body)] pt-2 border-t border-[var(--color-border)]/60">
+                            <div className="flex items-center gap-1.5">
+                                <Church className="w-4 h-4 text-[var(--color-terracotta)]" />
+                                <span>Askims Kyrka</span>
+                            </div>
+                            <span className="hidden sm:inline text-[var(--color-warm-muted)]">•</span>
+                            <div className="flex items-center gap-1.5">
+                                <Utensils className="w-4 h-4 text-[var(--color-terracotta)]" />
+                                <span>Reveljen</span>
+                            </div>
+                        </div>
                     </motion.div>
 
                     {/* Scroll indicator */}
@@ -102,7 +107,7 @@ export default function WelcomeHero() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 1.5 }}
-                        className="mt-20"
+                        className="mt-16"
                     >
                         <motion.div
                             animate={{ y: [0, 8, 0] }}

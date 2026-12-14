@@ -14,7 +14,7 @@ export default function Home() {
     const [showEnvelope, setShowEnvelope] = useState(true);
 
     return (
-        <div className="min-h-screen bg-[#fdfbf7]">
+        <div className="min-h-dvh bg-[var(--color-cream)]">
             <AnimatePresence>
                 {showEnvelope && (
                     <EnvelopeIntro onOpen={() => setShowEnvelope(false)} />

@@ -1,29 +1,39 @@
+/* Hallmark · built: the project · redesign: polish · theme: coral (by request) · genre: editorial */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    --background: 40 33% 98%;
-    --foreground: 25 20% 25%;
+    --background: 40 40% 98%;
+    --foreground: 25 15% 25%;
     --card: 40 30% 96%;
-    --card-foreground: 25 20% 25%;
+    --card-foreground: 25 15% 25%;
     --popover: 40 30% 96%;
-    --popover-foreground: 25 20% 25%;
-    --primary: 15 35% 45%;
-    --primary-foreground: 40 33% 98%;
-    --secondary: 35 25% 90%;
-    --secondary-foreground: 25 20% 25%;
-    --muted: 35 20% 92%;
+    --popover-foreground: 25 15% 25%;
+    --primary: 30 25% 45%;
+    --primary-foreground: 40 40% 98%;
+    --secondary: 35 20% 90%;
+    --secondary-foreground: 25 15% 25%;
+    --muted: 35 15% 92%;
     --muted-foreground: 25 10% 50%;
-    --accent: 15 30% 88%;
-    --accent-foreground: 25 20% 25%;
+    --accent: 30 25% 85%;
+    --accent-foreground: 25 15% 25%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 35 20% 86%;
-    --input: 35 20% 86%;
-    --ring: 15 35% 45%;
+    --border: 35 15% 85%;
+    --input: 35 15% 85%;
+    --ring: 30 25% 45%;
     --radius: 0.75rem;
+    --color-cream: #fdfbf7;
+    --color-cream-soft: #f7f3ed;
+    --color-espresso: #4a4038;
+    --color-terracotta: #c4a67c;
+    --color-champagne: #c9b8a8;
+    --color-champagne-light: #e8ddd0;
+    --color-warm-body: #6d5f52;
+    --color-warm-muted: #8a7968;
+    --color-rose-tint: #fdfbf7;
   }
   .wedding-image {
     width: 100%;
@@ -57,23 +67,8 @@
     --border: 0 0% 14.9%;
     --input: 0 0% 14.9%;
     --ring: 0 0% 83.1%;
-    --chart-1: 220 70% 50%;
-    --chart-2: 160 60% 45%;
-    --chart-3: 30 80% 55%;
-    --chart-4: 280 65% 60%;
-    --chart-5: 340 75% 55%;
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
   }
 }
-
-
 
 @layer base {
   * {

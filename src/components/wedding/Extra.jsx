@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import {Car, Plus, Heart, LucideMartini, LucideUtensils, MicVocal, Plane} from "lucide-react";
+import {Car, Plus, Heart, LucideMartini, MicVocal} from "lucide-react";
 import coupleImg from "../Untitled.jpg";
 
 export default function Extra() {
@@ -13,7 +13,7 @@ export default function Extra() {
                     transition={{ duration: 0.8 }}
                     className="text-center mb-16"
                 >
-                    <p className="text-[var(--color-terracotta)] tracking-[0.25em] uppercase text-sm mb-4 font-medium">Extra information</p>
+                    <p className="text-[var(--color-warm-muted)] text-sm mb-4 font-medium">Extra information</p>
                     <h2 className="font-serif text-4xl md:text-5xl text-[var(--color-espresso)] mb-4">Bra att veta</h2>
                     <div className="w-20 h-px bg-[var(--color-champagne)] mx-auto" />
                 </motion.div>
@@ -30,7 +30,7 @@ export default function Extra() {
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.6, delay: 0.1 }}
-                        className="bg-[var(--color-rose-tint)] rounded-2xl p-8 text-center border border-[var(--color-border)] shadow-sm"
+                        className="bg-white/80 backdrop-blur-sm rounded-2xl p-8 text-center border border-[var(--color-border)] shadow-sm"
                     >
                         <div className="w-14 h-14 rounded-full bg-white flex items-center justify-center mx-auto mb-4 shadow-sm border border-[var(--color-border)]">
                             <MicVocal className="w-6 h-6 text-[var(--color-terracotta)]" />
@@ -52,7 +52,7 @@ export default function Extra() {
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.6 }}
-                            className="bg-[var(--color-rose-tint)] rounded-2xl p-8 text-center border border-[var(--color-border)] shadow-sm"
+                            className="bg-white/80 backdrop-blur-sm rounded-2xl p-8 text-center border border-[var(--color-border)] shadow-sm"
                         >
                             <div className="w-14 h-14 rounded-full bg-white flex items-center justify-center mx-auto mb-4 shadow-sm border border-[var(--color-border)]">
                                 <LucideMartini className="w-6 h-6 text-[var(--color-terracotta)]" />
@@ -66,7 +66,7 @@ export default function Extra() {
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.6, delay: 0.1 }}
-                            className="bg-[var(--color-rose-tint)] rounded-2xl p-8 text-center border border-[var(--color-border)] shadow-sm"
+                            className="bg-white/80 backdrop-blur-sm rounded-2xl p-8 text-center border border-[var(--color-border)] shadow-sm"
                         >
                             <div className="w-14 h-14 rounded-full bg-white flex items-center justify-center mx-auto mb-4 shadow-sm border border-[var(--color-border)]">
                                 <Car className="w-6 h-6 text-[var(--color-terracotta)]" />
@@ -80,7 +80,7 @@ export default function Extra() {
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.6, delay: 0.1 }}
-                            className="bg-[var(--color-rose-tint)] rounded-2xl p-8 text-center border border-[var(--color-border)] shadow-sm col-span-full"
+                            className="bg-white/80 backdrop-blur-sm rounded-2xl p-8 text-center border border-[var(--color-border)] shadow-sm col-span-full"
                         >
                             <div className="w-14 h-14 rounded-full bg-white flex items-center justify-center mx-auto mb-4 shadow-sm border border-[var(--color-border)]">
                                 <Plus className="w-6 h-6 text-[var(--color-terracotta)]" />

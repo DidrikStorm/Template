@@ -2,7 +2,6 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Heart } from "lucide-react";
 
-
 export default function EnvelopeIntro({ onOpen }) {
     const [isOpening, setIsOpening] = useState(false);
 
@@ -14,7 +13,7 @@ export default function EnvelopeIntro({ onOpen }) {
     };
 
     // Heart particles
-    const hearts = Array.from({ length: 55 });
+    const hearts = Array.from({ length: 45 });
 
     return (
         <AnimatePresence>
@@ -22,13 +21,8 @@ export default function EnvelopeIntro({ onOpen }) {
                 initial={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.5 }}
-                className="fixed inset-0 z-[100] flex items-center justify-center overflow-hidden"
-                style={{
-                    background: "linear-gradient(180deg, #f5f0eb 0%, #ebe4dc 100%)",
-                    backgroundImage: `url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.08'/%3E%3C/svg%3E"), linear-gradient(180deg, #f5f0eb 0%, #ebe4dc 100%)`
-                }}
+                className="fixed inset-0 z-[100] flex items-center justify-center overflow-hidden bg-[var(--color-cream)]"
             >
-
                 {/* ❤️ Heart burst animation */}
                 {isOpening && (
                     <div className="pointer-events-none absolute inset-0 overflow-hidden z-[60]">
@@ -52,39 +46,26 @@ export default function EnvelopeIntro({ onOpen }) {
                                     ease: "easeOut",
                                     delay: Math.random() * 0.2
                                 }}
-                                className="absolute left-1/2 top-1/2 text-red-500"
-                                style={{
-                                    fontSize: `${Math.random() * 20 + 20}px`
-                                }}
+                                className="absolute left-1/2 top-1/2 text-rose-500"
                             >
-                                <Heart fill="red" color="red"
-                                       width={Math.random() * 40 + 40}   // bigger hearts
-                                       height={Math.random() * 40 + 40} />
+                                <Heart fill="currentColor" className="w-8 h-8 text-rose-400" />
                             </motion.div>
                         ))}
                     </div>
                 )}
 
-                {/* Decorative light rays */}
-                <div className="absolute top-0 right-0 w-1/2 h-full opacity-20 pointer-events-none"
-                     style={{
-                         background: "linear-gradient(135deg, transparent 0%, rgba(255,255,255,0.4) 50%, transparent 100%)"
-                     }}
-                />
-
-                <div className="relative flex flex-col items-center">
-
+                <div className="relative flex flex-col items-center px-6">
                     {/* Text above envelope */}
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 1, delay: 0.3 }}
-                        className="text-center mb-8 md:mb-12"
+                        className="text-center mb-10 md:mb-14"
                     >
-                        <p className="text-[var(--color-terracotta)] tracking-[0.25em] uppercase text-xs md:text-sm mb-4 font-medium">
-                            Varmt Välkomna till
+                        <p className="text-[var(--color-warm-muted)] text-xs md:text-sm mb-4 font-medium">
+                            Varmt välkomna till
                         </p>
-                        <h1 className="font-serif text-4xl md:text-6xl text-[var(--color-espresso)] italic">
+                        <h1 className="font-serif text-3xl md:text-5xl text-[var(--color-espresso)]">
                             Lydia och Vincents bröllop
                         </h1>
                     </motion.div>
@@ -104,9 +85,9 @@ export default function EnvelopeIntro({ onOpen }) {
                             className="relative z-10"
                         >
                             <div
-                                className="w-72 h-48 md:w-96 md:h-64 rounded-lg shadow-2xl relative"
+                                className="w-72 h-48 md:w-96 md:h-64 rounded-lg shadow-xl relative border border-[var(--color-champagne-light)]"
                                 style={{
-                                    background: "linear-gradient(145deg, #e8c4c4 0%, #ddb8b8 50%, #d4a8a8 100%)"
+                                    background: "linear-gradient(145deg, var(--color-champagne) 0%, var(--color-warm-muted) 50%, var(--color-champagne-light) 100%)"
                                 }}
                             >
                                 {/* Envelope flap */}
@@ -120,30 +101,19 @@ export default function EnvelopeIntro({ onOpen }) {
                                     <div
                                         className="w-72 md:w-96 h-28 md:h-36"
                                         style={{
-                                            background: "linear-gradient(145deg, #ddb8b8 0%, #d4a8a8 100%)",
+                                            background: "linear-gradient(145deg, var(--color-warm-muted) 0%, var(--color-champagne-light) 100%)",
                                             clipPath: "polygon(0 0, 50% 100%, 100% 0)",
                                             backfaceVisibility: "hidden"
                                         }}
                                     />
                                 </motion.div>
 
-                                {/* Inner fold lines */}
-                                <div
-                                    className="absolute bottom-0 left-0 w-full h-full opacity-30"
-                                    style={{
-                                        background: "linear-gradient(135deg, transparent 48%, #c49898 50%, transparent 52%), linear-gradient(225deg, transparent 48%, #c49898 50%, transparent 52%)"
-                                    }}
-                                />
-
                                 {/* Wax seal */}
                                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-30">
-                                    <div
-                                        className="w-14 h-14 md:w-16 md:h-16 rounded-full shadow-lg flex items-center justify-center"
-                                        style={{
-                                            background: "linear-gradient(145deg, #c9b8a8 0%, #b8a898 100%)"
-                                        }}
-                                    >
-                                        <div className="w-10 h-10 md:w-12 md:h-12 rounded-full border-2 border-[#a89888]/30" />
+                                    <div className="w-14 h-14 md:w-16 md:h-16 rounded-full shadow-lg flex items-center justify-center bg-[var(--color-terracotta)]">
+                                        <div className="w-10 h-10 md:w-12 md:h-12 rounded-full border border-white/40 flex items-center justify-center text-white font-serif text-xs">
+                                            L & V
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -156,7 +126,7 @@ export default function EnvelopeIntro({ onOpen }) {
                             initial={{ opacity: 0 }}
                             animate={{ opacity: 1 }}
                             transition={{ delay: 1.5, duration: 0.5 }}
-                            className="mt-10 md:mt-14 text-[var(--color-terracotta)] tracking-[0.25em] uppercase text-xs font-medium"
+                            className="mt-10 md:mt-14 text-[var(--color-warm-muted)] text-xs font-medium"
                         >
                             Tryck för att öppna
                         </motion.p>

@@ -54,7 +54,7 @@ const scheduleItems = [
 
 export default function Schedule() {
     return (
-        <section id="schema" className="py-24 md:py-32 bg-gradient-to-b from-[var(--color-cream)] to-[var(--color-cream-soft)]">
+        <section id="schema" className="py-24 md:py-32 bg-[var(--color-cream)]">
             <div className="container mx-auto px-6">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
@@ -63,7 +63,7 @@ export default function Schedule() {
                     transition={{ duration: 0.8 }}
                     className="text-center mb-16"
                 >
-                    <p className="text-[var(--color-terracotta)] tracking-[0.25em] uppercase text-sm mb-4 font-medium">Programmet</p>
+                    <p className="text-[var(--color-warm-muted)] text-sm mb-4 font-medium">Programmet</p>
                     <h2 className="font-serif text-4xl md:text-5xl text-[var(--color-espresso)] mb-4">Schema</h2>
                     <div className="w-20 h-px bg-[var(--color-champagne)] mx-auto" />
                 </motion.div>

@@ -68,7 +68,7 @@ function FAQItem({ faq, isOpen, onClick }) {
                                 href={faq.link.href}
                                 className="inline-block pb-6 text-[var(--color-terracotta)] hover:underline underline-offset-2 transition-colors"
                             >
-                                {faq.link.text} →
+                                {faq.link.text}
                             </a>
                         )}
                     </motion.div>
@@ -91,7 +91,7 @@ export default function FAQs() {
                     transition={{ duration: 0.8 }}
                     className="text-center mb-16"
                 >
-                    <p className="text-[var(--color-terracotta)] tracking-[0.25em] uppercase text-sm mb-4 font-medium">Frågor & Svar</p>
+                    <p className="text-[var(--color-warm-muted)] text-sm mb-4 font-medium">Frågor & Svar</p>
                     <h2 className="font-serif text-4xl md:text-5xl text-[var(--color-espresso)] mb-4">FAQs</h2>
                     <div className="w-20 h-px bg-[var(--color-champagne)] mx-auto" />
                 </motion.div>

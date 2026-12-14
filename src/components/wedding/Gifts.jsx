@@ -14,7 +14,7 @@ export default function Gifts() {
                     transition={{ duration: 0.8 }}
                     className="text-center mb-16"
                 >
-                    <p className="text-[var(--color-terracotta)] tracking-[0.25em] uppercase text-sm mb-4 font-medium">Med kärlek</p>
+                    <p className="text-[var(--color-warm-muted)] text-sm mb-4 font-medium">Med kärlek</p>
                     <h2 className="font-serif text-4xl md:text-5xl text-[var(--color-espresso)] mb-4">Presenter</h2>
                     <div className="w-20 h-px bg-[var(--color-champagne)] mx-auto" />
                 </motion.div>
